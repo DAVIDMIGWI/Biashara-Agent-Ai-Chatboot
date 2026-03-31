@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100" role="img" aria-label="Food illustrations">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8f0"/>
+      <stop offset="100%" stop-color="#f0e6d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="100" fill="url(#g1)"/>
+  <!-- Plate + stew -->
+  <g transform="translate(24,28)">
+    <ellipse cx="36" cy="52" rx="34" ry="10" fill="#c4a574" opacity="0.4"/>
+    <ellipse cx="36" cy="48" rx="30" ry="8" fill="#8b6914" opacity="0.35"/>
+    <circle cx="36" cy="42" r="22" fill="#d4a574" stroke="#a67c52" stroke-width="1.5"/>
+    <circle cx="36" cy="40" r="14" fill="#6b4423" opacity="0.85"/>
+    <circle cx="32" cy="38" r="4" fill="#c45c28" opacity="0.7"/>
+  </g>
+  <!-- Chapati stack -->
+  <g transform="translate(108,30)">
+    <ellipse cx="32" cy="58" rx="28" ry="8" fill="#c9a227" opacity="0.5"/>
+    <ellipse cx="32" cy="52" rx="26" ry="7" fill="#e8d48b"/>
+    <ellipse cx="32" cy="46" rx="24" ry="6" fill="#f5e6a8"/>
+    <ellipse cx="32" cy="40" rx="22" ry="5" fill="#faf3c8"/>
+  </g>
+  <!-- Chai cup -->
+  <g transform="translate(188,22)">
+    <path d="M20 8 L52 8 Q58 8 58 16 L58 48 Q58 58 48 58 L24 58 Q14 58 14 48 L14 16 Q14 8 20 8" fill="#f5f0e6" stroke="#8b7355" stroke-width="1.5"/>
+    <path d="M58 28 Q68 28 72 36 Q68 44 58 44" fill="none" stroke="#8b7355" stroke-width="2"/>
+    <ellipse cx="36" cy="14" rx="18" ry="6" fill="#c4a574" opacity="0.5"/>
+    <path d="M28 20 Q36 8 44 20" fill="none" stroke="#a67c52" stroke-width="1.2" opacity="0.6"/>
+  </g>
+  <!-- Grilled skewer / nyama -->
+  <g transform="translate(268,32)">
+    <rect x="8" y="36" width="4" height="28" rx="1" fill="#5c4033" transform="rotate(-8 10 50)"/>
+    <ellipse cx="28" cy="38" rx="14" ry="10" fill="#8b4513"/>
+    <ellipse cx="42" cy="42" rx="12" ry="9" fill="#6b3410"/>
+    <circle cx="34" cy="36" r="3" fill="#3d2314" opacity="0.4"/>
+  </g>
+  <!-- Salad bowl -->
+  <g transform="translate(352,30)">
+    <path d="M8 40 Q40 20 72 40 L68 56 Q40 64 12 56 Z" fill="#e8f5e9" stroke="#2e7d4f" stroke-width="1.2"/>
+    <ellipse cx="40" cy="38" rx="22" ry="8" fill="#66bb6a" opacity="0.7"/>
+    <circle cx="34" cy="36" r="5" fill="#ffca28"/>
+    <circle cx="46" cy="34" r="4" fill="#ef5350"/>
+  </g>
+  <line x1="0" y1="99" x2="480" y2="99" stroke="#2e7d4f" stroke-width="2" opacity="0.15"/>
+</svg>

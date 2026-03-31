@@ -1,0 +1,296 @@
+{
+  "business": "Savanna Bites Restaurant",
+  "currency": "KES",
+  "last_updated": "2026-03-16",
+  "note": "Prices are per serving. Breakfast served 6:30–10:30 AM, Lunch 11:30 AM–3 PM, Snacks available all day. Prices include VAT.",
+  "categories": [
+    {
+      "name": "Breakfast",
+      "name_sw": "Kifungua Kinywa",
+      "products": [
+        {
+          "sku": "BRK-001",
+          "name_en": "Mandazi (4 pcs) with Chai",
+          "name_sw": "Mandazi na Chai",
+          "description": "Freshly fried Swahili doughnuts served with a cup of Kenyan chai.",
+          "price": 120,
+          "unit": "serving",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house daily"
+        },
+        {
+          "sku": "BRK-002",
+          "name_en": "Eggs, Toast & Sausage",
+          "name_sw": "Mayai, Tosti na Soseji",
+          "description": "Two eggs (scrambled or fried), buttered toast, beef sausage, and sliced tomato.",
+          "price": 350,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "BRK-003",
+          "name_en": "Uji (Porridge)",
+          "name_sw": "Uji",
+          "description": "Traditional Kenyan fermented millet porridge, sweetened to taste. Served warm.",
+          "price": 80,
+          "unit": "cup",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "BRK-004",
+          "name_en": "Chapati & Beans",
+          "name_sw": "Chapati na Maharagwe",
+          "description": "Two soft chapatis with spiced kidney bean stew. A filling classic.",
+          "price": 200,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "BRK-005",
+          "name_en": "Fruit Salad & Yoghurt",
+          "name_sw": "Saladi ya Matunda na Yoghat",
+          "description": "Seasonal fruit mix (banana, mango, watermelon, passion) with natural yoghurt.",
+          "price": 250,
+          "unit": "bowl",
+          "in_stock": true,
+          "seasonal": true,
+          "origin": "Seasonal fruit from local farms"
+        },
+        {
+          "sku": "BRK-006",
+          "name_en": "Smokie Pasua with Kachumbari",
+          "name_sw": "Smokie Pasua na Kachumbari",
+          "description": "Grilled smokie sausage split open and topped with fresh kachumbari salsa.",
+          "price": 100,
+          "unit": "piece",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        }
+      ]
+    },
+    {
+      "name": "Lunch",
+      "name_sw": "Chakula cha Mchana",
+      "products": [
+        {
+          "sku": "LUN-001",
+          "name_en": "Nyama Choma (Beef) with Ugali & Kachumbari",
+          "name_sw": "Nyama Choma na Ugali na Kachumbari",
+          "description": "Charcoal-grilled beef ribs served with ugali and fresh tomato-onion kachumbari.",
+          "price": 650,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Beef sourced from Laikipia ranches"
+        },
+        {
+          "sku": "LUN-002",
+          "name_en": "Chicken Stew with Chapati",
+          "name_sw": "Mchuzi wa Kuku na Chapati",
+          "description": "Slow-cooked chicken in tomato-coconut sauce, served with two chapatis.",
+          "price": 550,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Free-range chicken from Kiambu"
+        },
+        {
+          "sku": "LUN-003",
+          "name_en": "Tilapia (Fried) with Ugali & Sukuma",
+          "name_sw": "Sato wa Kukaanga na Ugali na Sukuma",
+          "description": "Whole fried tilapia from Lake Victoria, served with ugali and sautéed sukuma wiki.",
+          "price": 600,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Lake Victoria tilapia"
+        },
+        {
+          "sku": "LUN-004",
+          "name_en": "Githeri Special",
+          "name_sw": "Githeri Maalum",
+          "description": "Maize and beans stew with vegetables, served with avocado and a side salad.",
+          "price": 300,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "LUN-005",
+          "name_en": "Pilau (Spiced Rice) with Kachumbari",
+          "name_sw": "Pilau na Kachumbari",
+          "description": "Aromatic Swahili spiced rice with beef, served with kachumbari and a banana.",
+          "price": 450,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house, Mombasa-style spice blend"
+        },
+        {
+          "sku": "LUN-006",
+          "name_en": "Mukimo with Stewed Beef",
+          "name_sw": "Mukimo na Nyama ya Kuchemsha",
+          "description": "Kikuyu-style mashed potatoes with peas, maize, and greens, served with beef stew.",
+          "price": 400,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "LUN-007",
+          "name_en": "Beans Stew with Rice (Vegetarian)",
+          "name_sw": "Maharagwe na Wali",
+          "description": "Spiced kidney beans in tomato sauce served with steamed white rice. Vegan-friendly.",
+          "price": 280,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        }
+      ]
+    },
+    {
+      "name": "Snacks",
+      "name_sw": "Vitafunio",
+      "products": [
+        {
+          "sku": "SNK-001",
+          "name_en": "Samosa (Beef) — 3 pcs",
+          "name_sw": "Sambusa ya Nyama (3)",
+          "description": "Crispy fried pastry triangles filled with spiced minced beef.",
+          "price": 150,
+          "unit": "serving (3 pcs)",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "SNK-002",
+          "name_en": "Bhajia (Potato) — plate",
+          "name_sw": "Bhajia za Viazi",
+          "description": "Spiced potato fritters, Mombasa-style, served with tamarind chutney.",
+          "price": 180,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "SNK-003",
+          "name_en": "Chips (French Fries)",
+          "name_sw": "Chipsi",
+          "description": "Hand-cut potato fries, crispy and golden. Add ketchup or chilli sauce.",
+          "price": 200,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "SNK-004",
+          "name_en": "Chips Masala",
+          "name_sw": "Chipsi Masala",
+          "description": "French fries tossed with spiced onion-tomato masala sauce. Street food favourite.",
+          "price": 250,
+          "unit": "plate",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "SNK-005",
+          "name_en": "Mishkaki (Beef Skewers) — 3 pcs",
+          "name_sw": "Mishkaki ya Nyama (3)",
+          "description": "Grilled beef skewers marinated in garlic-ginger sauce. Served with lime wedge.",
+          "price": 300,
+          "unit": "serving (3 skewers)",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Made in-house"
+        },
+        {
+          "sku": "SNK-006",
+          "name_en": "Mutura (African Sausage)",
+          "name_sw": "Mutura",
+          "description": "Kenyan-style blood sausage grilled over charcoal. Served with kachumbari.",
+          "price": 100,
+          "unit": "piece",
+          "in_stock": false,
+          "seasonal": false,
+          "origin": "Made in-house (available evenings only)"
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "name_sw": "Vinywaji",
+      "products": [
+        {
+          "sku": "DRK-001",
+          "name_en": "Kenyan Chai (Tea)",
+          "name_sw": "Chai",
+          "description": "Classic Kenyan tea brewed with milk, ginger, and cardamom.",
+          "price": 50,
+          "unit": "cup",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "Kericho tea leaves"
+        },
+        {
+          "sku": "DRK-002",
+          "name_en": "Fresh Passion Juice",
+          "name_sw": "Juisi ya Passion",
+          "description": "Freshly squeezed passion fruit juice, sweetened to taste.",
+          "price": 150,
+          "unit": "glass",
+          "in_stock": true,
+          "seasonal": true,
+          "origin": "Seasonal fruit"
+        },
+        {
+          "sku": "DRK-003",
+          "name_en": "Mango Juice",
+          "name_sw": "Juisi ya Maembe",
+          "description": "Fresh blended mango juice. Available during mango season (Oct–Mar).",
+          "price": 150,
+          "unit": "glass",
+          "in_stock": true,
+          "seasonal": true,
+          "origin": "Embu/Meru mangoes"
+        },
+        {
+          "sku": "DRK-004",
+          "name_en": "Soda (Coke, Fanta, Sprite)",
+          "name_sw": "Soda",
+          "description": "300ml bottle. Coca-Cola, Fanta Orange, or Sprite.",
+          "price": 80,
+          "unit": "bottle",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "KWAL"
+        },
+        {
+          "sku": "DRK-005",
+          "name_en": "Water (500ml)",
+          "name_sw": "Maji",
+          "description": "Bottled still water.",
+          "price": 50,
+          "unit": "bottle",
+          "in_stock": true,
+          "seasonal": false,
+          "origin": "N/A"
+        }
+      ]
+    }
+  ]
+}

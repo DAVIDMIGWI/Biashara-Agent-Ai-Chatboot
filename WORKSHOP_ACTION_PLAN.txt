@@ -1,0 +1,118 @@
+Biashara Agent Workshop - Action and Implementation Plan
+Date: 2026-03-31
+
+Objective
+- Complete the full workshop flow end-to-end and produce a runnable bilingual restaurant agent with grounded data, evaluation evidence, and export-ready code.
+
+Current status (observed)
+- Dependencies installed from requirements.txt.
+- MCP server start check: successful on http://127.0.0.1:8000.
+- Web app start is blocked until GITHUB_TOKEN is set.
+
+Phase 0 - Pre-flight and access checks
+[ ] Confirm VS Code extensions are installed:
+    - AI Toolkit
+    - Python extension
+[ ] Confirm access to required external services:
+    - GitHub account + Copilot
+    - Azure subscription
+    - Microsoft Foundry project with gpt-4.1-mini deployed
+    - Event API key + endpoint URL
+[ ] Create/activate project virtual environment (if not active each session):
+    - python3 -m venv venv
+    - source venv/bin/activate
+[ ] Install dependencies:
+    - pip install -r requirements.txt
+
+Phase 1 - Model + agent foundation (Workshop 03-04)
+[ ] Register custom model in AI Toolkit using event endpoint/key.
+[ ] Create agent in Agent Builder:
+    - Name: Biashara-Bot
+    - Model: gpt-4.1-mini
+[ ] Run baseline prompt before prompt engineering:
+    - "Do you have chapati and beans? How much is it?"
+[ ] Paste system prompt from workshop/04-system-prompt.md.
+[ ] Add safety guardrails block to limit scope to Savanna Bites topics.
+[ ] Save to Local in Agent Builder after each major update.
+
+Phase 2 - Grounding with MCP tools (Workshop 05)
+[ ] Run MCP server:
+    - python mcp-server/server.py
+[ ] Configure Agent Builder MCP config with HTTP server:
+    - URL: http://127.0.0.1:8000/mcp
+    - Type: http
+[ ] Attach MCP server in Agent Builder tools list.
+[ ] Validate grounded behavior with English + Swahili queries.
+[ ] Implement bonus tool in mcp-server/server.py:
+    - get_daily_specials (reads mcp-server/data/daily-specials.json)
+[ ] Restart server and reconnect MCP to refresh tools.
+[ ] Re-test with promotions/specials queries.
+
+Phase 3 - Evaluation and quality gate (Workshop 06)
+[ ] Create 5 manual eval rows in Agent Builder Evaluation tab.
+[ ] Run response generation for all rows.
+[ ] Score each row (thumb up/down) against:
+    - groundedness
+    - language fidelity
+    - refusal/safety behavior
+    - complaint handling quality
+[ ] Run AI-assisted evaluation with:
+    - relevance
+    - coherence
+    - evaluator model: gpt-4.1-mini
+[ ] Capture weak responses and update prompt/tooling accordingly.
+
+Phase 4 - Web app deployment (Workshop 07)
+[ ] Set GitHub token:
+    - export GITHUB_TOKEN="..."
+    - optional: webapp/.env
+[ ] Start app:
+    - python webapp/app.py
+[ ] Validate chat on http://127.0.0.1:5000 with:
+    - fast budget request
+    - Swahili delivery request
+    - bulk catering request
+[ ] Verify tool-calling behavior and response language consistency.
+
+Phase 5 - Export and production readiness (Workshop 08)
+[ ] Export code from Agent Builder:
+    - SDK: Microsoft Agent Framework
+    - Language: Python
+[ ] Save exported code into a tracked project path.
+[ ] Define first production backlog:
+    - more eval rows (10-20)
+    - add at least one FAQ
+    - add at least one new MCP tool
+[ ] Prepare deployment integration target (web/WhatsApp/internal).
+
+Project Todo List (execution order)
+1. [ ] Confirm all external credentials and subscriptions.
+2. [ ] Complete AI Toolkit model registration.
+3. [ ] Build baseline Biashara-Bot agent.
+4. [ ] Apply final system prompt + guardrails.
+5. [ ] Connect MCP HTTP server tools.
+6. [ ] Add and test get_daily_specials tool.
+7. [ ] Run manual + AI-assisted evaluations.
+8. [ ] Set GITHUB_TOKEN and run web app.
+9. [ ] Export code and define production backlog.
+10.[ ] Create final demo script (3-5 user journeys).
+
+Definition of done
+- Agent answers only Savanna Bites-related questions.
+- Agent responds in correct language from latest user message.
+- MCP-grounded answers are used for menu/FAQ facts.
+- Prompt injection attempts are refused safely.
+- Web app runs locally with successful multi-turn chats.
+- Exported Python agent code is saved and ready for version control.
+
+Risks and mitigations
+- Missing credentials/access: collect all keys before Phase 1.
+- MCP not reflecting new tools: restart server and reconnect tool config.
+- Language inconsistency: tighten language guardrail and retest.
+- Hallucinated menu details: enforce tool usage in prompts/evals.
+
+Questions needing your confirmation
+1) Do you already have the event API endpoint/key and Foundry model deployment ready?
+2) Should I implement the get_daily_specials MCP tool for you now?
+3) Should I create a webapp/.env template file next to speed up local startup?
+4) Do you want me to execute Phases 1-4 directly in your environment now, step by step?
