@@ -33,21 +33,22 @@ Build a bilingual (English, Swahili), AI assistant for Savanna Bites restaurant 
 
 ## Getting Started
 
-### Fork this repo
-
-1. [Fork](https://github.com/BethanyJep/Safaricom-Decode-Agents-Workshop/fork) this repository
-1. Clone your fork locally:
+### Clone this repo
 
 ```bash
-git clone https://github.com/<your-username>/Safaricom-Decode-Agents-Workshop.git
-cd Safaricom-Decode-Agents-Workshop
+git clone https://github.com/DAVIDMIGWI/Biashara-Agent-Ai-Chatboot.git
+cd Biashara-Agent-Ai-Chatboot
 ```
 
-1. Open the folder in VS Code:
+Open the folder in VS Code (or your editor):
 
 ```bash
 code .
 ```
+
+### Original workshop upstream
+
+The material is based on the [Safaricom Decode Agents Workshop](https://github.com/BethanyJep/Safaricom-Decode-Agents-Workshop). To start from upstream instead, [fork it](https://github.com/BethanyJep/Safaricom-Decode-Agents-Workshop/fork) and clone your fork.
 
 Then follow the workshop steps starting at [workshop/01-overview.md](workshop/01-overview.md).
 
