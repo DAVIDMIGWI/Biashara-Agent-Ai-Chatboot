@@ -1,4 +1,10 @@
-# Biashara Agent Workshop
+# Biashara-Agent-Ai-Chatboot
+
+Bilingual (English, Swahili) AI assistant for **Savanna Bites** (Nairobi): **Microsoft Foundry**, **AI Toolkit**, Flask web app, and MCP-backed menu/FAQs.
+
+---
+
+## Workshop
 
 Build a bilingual (English, Swahili), AI assistant for Savanna Bites restaurant (Nairobi), using **Microsoft Foundry** and the **AI Toolkit** in VS Code.
 
